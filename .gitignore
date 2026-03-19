@@ -7,3 +7,7 @@
 # Keep only the project folder
 !skills360/
 !skills360/**
+
+# Exclude Python cache artifacts inside tracked folder
+skills360/**/__pycache__/
+skills360/**/*.py[cod]
