@@ -1,0 +1,9 @@
+*
+
+# Keep repository metadata files tracked
+!.gitignore
+!README.md
+
+# Keep only the project folder
+!skills360/
+!skills360/**
